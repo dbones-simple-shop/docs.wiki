@@ -3,6 +3,19 @@ Welcome to the simple store, this is a small project to demonstrate monitoring a
 - [slides](https://docs.google.com/presentation/d/1E1h3Y_TOskIPLG_4GCP9NaOOGAFalUoILcSRDJ8gCeo/edit#slide=id.g4dfce81f19_0_45)
 - Docker images - please note the lastest known working versions of each container is specified in the deployments.yaml
 
+![](https://user-images.githubusercontent.com/183849/64608086-ca700a80-d3c1-11e9-8173-ba32a67f8c03.png)
+
+The solution looks at using:
+
+- *Rancher / Graphana* - Dashbaords 
+- *Istio (Envoy) / Prometheus* - to provide metrics 
+- *Kiali* - Topology, note Kiali can use data from Prometheus and Jaeger
+- *Jaeger* - Tracing (via OpenTracing)
+- *Datadog* - Logging (note this can be used for all)  
+
+an alternative for Metrics, Topology, Tracing and Dashboards look at Skywalking.
+
+
 # Repositories
 
 - core - shared .net application/framework code (setup of logging, messagebus, database, monitoring etc)
