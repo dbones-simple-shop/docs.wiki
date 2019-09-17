@@ -41,6 +41,4 @@ as this is a demo for monitoring there are some design issues which have been sk
 - Concurrency - consider version number on models (Optimistic).
 - Service Registration - in .NET Core we can register services, the core project is a quick impl of this, consider neatening it up.
 - Application Framework Packages - Core is 1 package separate this into multiple, 1 for each concern, as at the moment your service will have a dependency on packages it does not use.
-- 
-
 
