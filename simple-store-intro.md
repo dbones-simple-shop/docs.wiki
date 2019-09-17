@@ -39,7 +39,7 @@ at the moment all services are inside a container, consider using a PaaS instanc
 service repos have:
 
 - src - all the source files
-- ci - Circle CI build scripts
+- .circleci - Circle CI build scripts
 - k8s - kubernetes deployment files - not using helm atm.
 
 # Design issues
