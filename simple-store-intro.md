@@ -14,6 +14,7 @@ The solution looks at using:
 - *Datadog* - Logging (note this can be used for all)  
 
 an alternative for Metrics, Topology, Tracing and Dashboards look at Apache Skywalking.
+
 an alternative service mesh consider https://linkerd.io, or https://mae.sh/
 
 
