@@ -49,10 +49,13 @@ as this is a demo for monitoring there are some design issues which have been sk
 - **REST model** - the anemic domain model is stored in the db and exposed directly to over the web api - look at ports and adaptors to solve this.
 - **Domain model** - it's anemic, this maybe ok for you, consider DDD or Transcript
 - **Eventing without transactions** - all events are happening within a DB transaction, meaning that if the transaction fails the event has already been published - consider Event filters and the CAP pattern (with regards to events)
+- **dead letter queue** - how to handle messages which cannot be processed.
+- **API Versioning** - this is a quick impl, all API (HTTP and AMQP) need to be versioned
 - **Security** - there is none - consider OpenId Connect, and integrate with the api gateway
 - **HELM Charts** - consider using them, and set the deployment to be rolling
 - **Secrets** - currently stored in config files, consider Hashi Corp Vault
 - **Concurrency** - consider version number on models (Optimistic).
 - **dotnet core ioc registrations** - in .NET Core we can register services, the *core* project is a quick impl of this, consider neatening it up.
-- **Application Framework Packages** - Core is 1 package separate this into multiple, 1 for each concern, as at the moment your service will have a dependency on packages it does not use.
+- **Application Framework Packages** - Core is 1 package, consider separating this into multiple, 1 for each concern, as at the moment your service will have a dependency on packages it does not use.
 - **Interfaces** - the code uses direct dependencies, this debatable, even more so with micro-services (i can see the point both ways)
+- **Automated testing** - any good automated testing framework should work, consider contract testing minimum, as it acts as documentation.
