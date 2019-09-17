@@ -18,12 +18,13 @@ an alternative for Metrics, Topology, Tracing and Dashboards look at Skywalking.
 
 # Repositories
 
-- core - shared .net application/framework code (setup of logging, messagebus, database, monitoring etc)
-- apigateway - implementation of the api gateway using Ocelot (its mainly configuration)
-- basket - users store items in the basket, the basket can be created and checkedout. Uses redis as a quick temporary store.
-- catalog - items which the shop offer, images are stored on disk and the metadata is in a prosgres database.
-- ordering - contains all the orders, these are created from the basket being checked out and are set in the ready state once the stock as been reserved.
-- warehouse - contains the stock information, i.e. quantity, when a basket is checked out this will reserve stock and when the order is completed, the stock will be removed.
+- [core](https://github.com/dbones-simple-shop/core/tree/master/src/Core) - shared .net application/framework code (setup of logging, messagebus, database, monitoring etc)
+- [apigateway](https://github.com/dbones-simple-shop/api-gateway) - implementation of the api gateway using Ocelot (its mainly configuration)
+- [basket](https://github.com/dbones-simple-shop/basket) - users store items in the basket, the basket can be created and checkedout. Uses redis as a quick temporary store.
+- [catalog](https://github.com/dbones-simple-shop/catalog) - items which the shop offer, images are stored on disk and the metadata is in a prosgres database.
+- [ordering](https://github.com/dbones-simple-shop/ordering) - contains all the orders, these are created from the basket being checked out and are set in the ready state once the stock as been reserved.
+- [warehouse](https://github.com/dbones-simple-shop/warehouse) - contains the stock information, i.e. quantity, when a basket is checked out this will reserve stock and when the order is completed, the stock will be removed.
+- [infra](https://github.com/dbones-simple-shop/infra) - setup of the cluster (k8s and terraform)
 
 # stateful services
 
