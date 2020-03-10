@@ -50,7 +50,7 @@ as this is a demo for monitoring there are some design issues which have been sk
 
 - **REST model** - the anemic domain model is stored in the db and exposed directly to over the web api - look at ports and adaptors to solve this.
 - **Domain model** - it's anemic, this maybe ok for you, consider DDD or Transcript
-- **Eventing without transactions** - all events are happening within a DB transaction, meaning that if the transaction fails the event has already been published - consider Event filters and the CAP pattern (with regards to events)
+- **Eventing without transactions** - all events are happening within a DB transaction, meaning that if the transaction fails the event has already been published - consider Event filters and the CAP (dotnet opensource project with regards to events), NServiceBus or AllAboard
 - **Dead letter queue** - we have a retry policy, however look into how to handle messages which cannot be processed.
 - **API Versioning** - this is a quick impl, all API (HTTP and AMQP) need to be versioned
 - **Security** - there is none - consider OpenId Connect, and integrate with the api gateway
